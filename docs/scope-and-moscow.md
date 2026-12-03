@@ -45,23 +45,23 @@
 | Mức ưu tiên | Mã | Hạng mục | Lý do |
 | :--- | :--- | :--- | :--- |
 | **M – MUST HAVE** | **M01** | Hồ sơ và tải CV | Thiếu một trong các hạng mục này, MVP không đáp ứng mục tiêu cốt lõi hoặc không bảo vệ được hồ sơ cá nhân. |
-| **M – MUST HAVE** | **M02** | Trích xuất nội dung CV | *(Nt)* |
-| **M – MUST HAVE** | **M03** | Danh sách, tìm/lọc JD | *(Nt)* |
-| **M – MUST HAVE** | **M04** | Đối chiếu CV–JD và gợi ý việc làm | *(Nt)* |
-| **M – MUST HAVE** | **M05** | AI tư vấn nghề nghiệp | *(Nt)* |
-| **M – MUST HAVE** | **M06** | Bảo vệ và xóa CV | *(Nt)* |
+| **M – MUST HAVE** | **M02** | Trích xuất nội dung CV | Thiếu một trong các hạng mục này, MVP không đáp ứng mục tiêu cốt lõi hoặc không bảo vệ được hồ sơ cá nhân. |
+| **M – MUST HAVE** | **M03** | Danh sách, tìm/lọc JD | Thiếu một trong các hạng mục này, MVP không đáp ứng mục tiêu cốt lõi hoặc không bảo vệ được hồ sơ cá nhân. |
+| **M – MUST HAVE** | **M04** | Đối chiếu CV–JD và gợi ý việc làm | Thiếu một trong các hạng mục này, MVP không đáp ứng mục tiêu cốt lõi hoặc không bảo vệ được hồ sơ cá nhân. |
+| **M – MUST HAVE** | **M05** | AI tư vấn nghề nghiệp | Thiếu một trong các hạng mục này, MVP không đáp ứng mục tiêu cốt lõi hoặc không bảo vệ được hồ sơ cá nhân. |
+| **M – MUST HAVE** | **M06** | Bảo vệ và xóa CV | Thiếu một trong các hạng mục này, MVP không đáp ứng mục tiêu cốt lõi hoặc không bảo vệ được hồ sơ cá nhân. |
 | **S – SHOULD HAVE** | **S01** | Phân tích khoảng trống kỹ năng chi tiết | Tăng giá trị sử dụng và cá nhân hóa, nhưng MVP vẫn vận hành nếu hoãn. |
-| **S – SHOULD HAVE** | **S02** | Lộ trình học tập | *(Nt)* |
-| **S – SHOULD HAVE** | **S03** | Gợi ý chỉnh sửa CV | *(Nt)* |
-| **S – SHOULD HAVE** | **S04** | Theo dõi ứng tuyển và dashboard | *(Nt)* |
+| **S – SHOULD HAVE** | **S02** | Lộ trình học tập | Tăng giá trị sử dụng và cá nhân hóa, nhưng MVP vẫn vận hành nếu hoãn. |
+| **S – SHOULD HAVE** | **S03** | Gợi ý chỉnh sửa CV | Tăng giá trị sử dụng và cá nhân hóa, nhưng MVP vẫn vận hành nếu hoãn. |
+| **S – SHOULD HAVE** | **S04** | Theo dõi ứng tuyển và dashboard | Tăng giá trị sử dụng và cá nhân hóa, nhưng MVP vẫn vận hành nếu hoãn. |
 | **C – COULD HAVE** | **C01** | Phỏng vấn thử bằng AI | Tăng trải nghiệm; chỉ triển khai khi đủ thời gian và nguồn lực. |
-| **C – COULD HAVE** | **C02** | Gợi ý thư ứng tuyển | *(Nt)* |
-| **C – COULD HAVE** | **C03** | Thông báo việc làm | *(Nt)* |
-| **C – COULD HAVE** | **C04** | Thống kê xu hướng tuyển dụng | *(Nt)* |
+| **C – COULD HAVE** | **C02** | Gợi ý thư ứng tuyển | Tăng trải nghiệm; chỉ triển khai khi đủ thời gian và nguồn lực. |
+| **C – COULD HAVE** | **C03** | Thông báo việc làm | Tăng trải nghiệm; chỉ triển khai khi đủ thời gian và nguồn lực. |
+| **C – COULD HAVE** | **C04** | Thống kê xu hướng tuyển dụng | Tăng trải nghiệm; chỉ triển khai khi đủ thời gian và nguồn lực. |
 | **W – WON’T HAVE** | **W01** | Tự động gửi CV | Ngoài phạm vi học phần; chi phí, độ phức tạp hoặc rủi ro cao. |
-| **W – WON’T HAVE** | **W02** | Sàn tuyển dụng hoàn chỉnh | *(Nt)* |
-| **W – WON’T HAVE** | **W03** | App di động riêng | *(Nt)* |
-| **W – WON’T HAVE** | **W04** | Huấn luyện LLM từ đầu | *(Nt)* |
+| **W – WON’T HAVE** | **W02** | Sàn tuyển dụng hoàn chỉnh | Ngoài phạm vi học phần; chi phí, độ phức tạp hoặc rủi ro cao. |
+| **W – WON’T HAVE** | **W03** | App di động riêng | Ngoài phạm vi học phần; chi phí, độ phức tạp hoặc rủi ro cao. |
+| **W – WON’T HAVE** | **W04** | Huấn luyện LLM từ đầu | Ngoài phạm vi học phần; chi phí, độ phức tạp hoặc rủi ro cao. |
 
 * **Nguyên tắc:** Hoàn thành toàn bộ **Must** trước khi mở rộng **Should** và **Could**. **Won’t** là giới hạn phạm vi, không phải chức năng bị loại bỏ vĩnh viễn.
 
